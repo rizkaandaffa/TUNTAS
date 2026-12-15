@@ -301,7 +301,7 @@ function TuntasWorkspace() {
             </div>
           </div>
 
-          {activePage !== 'dashboard' && (
+          {activePage !== 'dashboard' && activePage !== 'requests' && (
             <button
               type="button"
               onClick={() => openCreateModal()}
